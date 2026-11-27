@@ -1,0 +1,21 @@
+{
+  "sessionId": "6c00aca9-1bf8-440a-b4b4-80577cd527b2",
+  "name": "Please give me the exact URL",
+  "createdAt": "2026-11-27T18:36:56.860Z",
+  "filename": "6c00aca9-1bf8-440a-b4b4-80577cd527b2.json",
+  "geminiStarted": false,
+  "messages": [
+    {
+      "id": "bd08d057-3d65-41ae-9303-d7c5dc7df32c",
+      "role": "user",
+      "content": "Please give me the exact URL for my Django Admin dashboard in the current Antigravity environment.\n\nAlso confirm:\n\n1. Is the Django server running?\n2. Has the database been migrated?\n3. Has a superuser account been created?\n4. What username should I use?\n5. If no superuser exists, guide me through creating one securely.\n\nDo not expose or display any existing passwords or secret keys.",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-27T18:36:57.838Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
+}

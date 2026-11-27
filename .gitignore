@@ -1,14 +1,22 @@
-# What a project can make again, and nobody needs to keep.
-node_modules/
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
 .venv/
 venv/
-__pycache__/
-target/
-vendor/
-.gradle/
-DerivedData/
-.next/cache/
-.turbo/
-.cache/
+.pytest_cache/
+
+# Environment & Local Database
+.env
+db.sqlite3
+db.sqlite3-journal
+
+# Media uploads & collected static files
+media/
+staticfiles/
+
+# Frontend / OS
+node_modules/
 .DS_Store
 *.log

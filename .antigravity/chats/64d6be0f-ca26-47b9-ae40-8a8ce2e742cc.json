@@ -40,6 +40,18 @@
       "created_at": "2026-11-27T17:15:31.598Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "49b088a0-2d7f-48d3-af5d-95d54376f38a",
+      "role": "agent",
+      "content": "You can view the live site in the app here: **https://antigravity.luch.dev/site/e84e1d5c-f2b8-4f5c-8c43-563bac8a5b1c/5d28a54e684ddb7d72bf3172/**\n\n---\n\n### Key Updates & Enhancements Completed\n\n1. **Dual-Mode Serving & Instant Preview Compatibility**\n   - Configured [settings.py](file:///home/agent/workspace/config/settings.py) to support both root and subpath environments without host or static asset resolution issues.\n   - Built the `export_static` management command in [export_static.py](file:///home/agent/workspace/portfolio/management/commands/export_static.py) to generate pre-rendered HTML mirrors ([index.html](file:///home/agent/workspace/index.html) and dedicated project pages under `projects/`).\n   - This ensures that anyone opening the web preview link can immediately browse Faith Akilor’s portfolio, explore all 5 project case studies, test the category filter, and experience the typewriter headline animations even without a live Python WSGI server active.\n\n2. **Refined Navigation & Anchor Resolvers**\n   - Updated [base.html](file:///home/agent/workspace/templates/base.html) navigation, mobile drawer, and footer links to intelligently resolve anchor targets (`#about`, `#projects`, `#contact`) directly on the current document when on the homepage, while preserving full routes (`/#about`) when browsing individual case study pages.\n\n3. **Complete Test Suite**\n   - Added unit test coverage for static exports in [tests.py](file:///home/agent/workspace/portfolio/tests.py).\n   - All **14 automated tests** pass:\n     - Model validators (PDF headers, hex colors, image sizes)\n     - Database-driven homepage rendering\n     - Instant CMS reactivity without code changes\n     - Staff draft preview workflow (`?preview=1`)\n     - Category filtering (HTML view and REST API endpoints)\n     - SEO `/sitemap.xml` and `/robots.txt`\n     - Genuine CV download and unavailable state handling\n     - Contact form submission, rate limiting, and spam protection\n     - Static mirror export\n\n---\n\n### Quick Access\n\n- **Web Preview Link:** https://antigravity.luch.dev/site/e84e1d5c-f2b8-4f5c-8c43-563bac8a5b1c/5d28a54e684ddb7d72bf3172/\n- **Setup & Deployment Guide:** [README.md](file:///home/agent/workspace/README.md)\n- **Local Django Admin Dashboard:** `/studio-admin/` (or your customized `DJANGO_ADMIN_URL`)\n\n*(Note: If you wish to connect this project to a GitHub repository, tap the GitHub mark at the top of the chat — your complete project history will be connected automatically.)*",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "402baf1a-f5fb-4fb8-abd9-acabc2e0b9d1",
+      "created_at": "2026-11-27T17:18:45.076Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }

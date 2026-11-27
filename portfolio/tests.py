@@ -49,6 +49,15 @@ def temp_media_root(settings):
 # Model & Validator Tests
 # ---------------------------------------------------------------------------
 
+@pytest.mark.django_db
+def test_export_static_management_command(seeded_db):
+    from django.core.management import call_command
+    call_command('export_static')
+    assert Path('index.html').exists()
+    assert 'Faith Akilor' in Path('index.html').read_text()
+
+
+@pytest.mark.django_db
 def test_validators_reject_invalid_inputs():
     with pytest.raises(ValidationError):
         validate_hex_color('not-a-color')

@@ -1,6 +1,6 @@
-# Faith Akilor — Portfolio & Content Management System
+# Faith Akiror — Portfolio & Content Management System
 
-A production-ready, database-driven personal portfolio and Content Management System (CMS) built with **Python**, **Django**, and **Django REST Framework** for **Faith Akilor** (Full-Stack Developer, UI/UX Designer, Graphic Designer, and Creative Technologist based in Uganda).
+A production-ready, database-driven personal portfolio and Content Management System (CMS) built with **Python**, **Django**, and **Django REST Framework** for **Faith Akiror** (Full-Stack Developer, UI/UX Designer, Graphic Designer, and Creative Technologist based in Uganda).
 
 > **Brand Statement:** “Building meaningful digital experiences through technology, design, and purpose.”
 

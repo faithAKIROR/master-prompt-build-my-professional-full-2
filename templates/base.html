@@ -162,7 +162,7 @@
         <ul>
           {% for item in nav_items %}
             <li>
-              <a href="{% if item.href|slice:':1' == '#' %}{% url 'portfolio:home' %}{{ item.href }}{% else %}{{ item.href }}{% endif %}">{{ item.label }}</a>
+              <a href="{% if item.href|slice:':1' == '#' %}{% if not request.resolver_match or request.resolver_match.view_name == 'portfolio:home' %}{{ item.href }}{% else %}{% url 'portfolio:home' %}{{ item.href }}{% endif %}{% else %}{{ item.href }}{% endif %}">{{ item.label }}</a>
             </li>
           {% endfor %}
         </ul>
